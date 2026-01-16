@@ -22,7 +22,7 @@
         "symfony/security-core": "^4.4|^5.2|^6.0",
         "symfony/framework-bundle": "^4.4|^5.2|^6.0",
         "symfony/string": "^5.2|^6.0",
-        "nette/utils": "^3.2",
+        "nette/utils": "~4.0.0",
         "ramsey/uuid": "^4.0",
         "symfony/polyfill-php80": "^1.22"
     },
